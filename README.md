@@ -28,6 +28,7 @@ A curated list of awesome Haitian tech resources, open-source projects, communit
 - [Kreyòl-MT](https://github.com/JHU-CLSP/Kreyol-MT) — Machine Translation models for Latin American, Caribbean, and Colonial African Creole languages, including Haitian.
 - [CreoleTranslator-android](https://github.com/jbaker00/CreoleTranslator-android) — An open-source Haitian Creole / English voice translator for Android using Groq AI.
 - [ht_localization](https://github.com/midsonlajeanty/ht_localization) — A Flutter package adding native Haitian Creole (ht) localization support for Flutter apps.
+- [Kominote](https://mykominote.com) - The community and marketplace platform for the Haitian diaspora. Shop Haitian, hire professionals, and build stronger communities.
 
 ## Communities
 
