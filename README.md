@@ -28,6 +28,7 @@ A curated list of awesome Haitian tech resources, open-source projects, communit
 - [Kreyòl-MT](https://github.com/JHU-CLSP/Kreyol-MT) — Machine Translation models for Latin American, Caribbean, and Colonial African Creole languages, including Haitian.
 - [CreoleTranslator-android](https://github.com/jbaker00/CreoleTranslator-android) — An open-source Haitian Creole / English voice translator for Android using Groq AI.
 - [ht_localization](https://github.com/midsonlajeanty/ht_localization) — A Flutter package adding native Haitian Creole (ht) localization support for Flutter apps.
+- [Kominote](https://mykominote.com) - The community and marketplace platform for the Haitian diaspora. Shop Haitian, hire professionals, and build stronger communities.
 
 ## Communities
 
@@ -35,6 +36,7 @@ A curated list of awesome Haitian tech resources, open-source projects, communit
 
 - [Haitians in Tech](https://haitiansintech.org) — A global open-source community bridging the Haitian diaspora and local technical talent.
 - [Coding Club Haïti](https://codingclubhaiti.com) — A nationwide tech community with coding clubs across Haitian cities, offering education, hackathons, and build projects.
+- [FOHAMU](https://fohamu.com) - Focus Haitian Music Inc. (FOHAMU) is dedicated to the growth and empowerment of Haitian youth and creating a brighter future for Haiti's tomorrow.
 - [DevHaiti](https://www.devhaiti.org) — On a mission to turn Haiti into the engineering powerhouse of the Caribbean, providing mentorship, scholarships, and community.
 - [tichaiti](https://github.com/tichaiti/about-tichaiti) — A Slack-based Haitian tech community (tic + Ayiti) with live tech-talks, open-source projects, and peer learning.
 - [AyitiDev](https://github.com/AyitiDev) — The open-source organization behind Awesome Ayiti, curating Haitian tech resources and fostering contributor community. [Join the Discord](https://discord.gg/h4vEVwSp8).
@@ -82,6 +84,7 @@ A curated list of awesome Haitian tech resources, open-source projects, communit
 - [Creole NLP](https://creole-nlp.github.io) — A community-maintained resource hub centralizing NLP data, papers, and models for Creole languages (Haitian, Antillean, Louisiana, and more).
 - [Palmis Labs](https://www.palmislabs.com) — AI models and datasets optimized for Haitian Creole and French, including speech recognition and NLU.
 - [Kreyòl-MT](https://huggingface.co/jhu-clsp/kreyol-mt) — Machine Translation models (mBART) fine-tuned for Haitian Creole and other Creole languages, by Johns Hopkins CLSP.
+- [Kreyòlib](https://github.com/AyitiDev/kreyolib) - A software library for Haitian Creole (Kreyòl Ayisyen) natural language processing, text normalization, and localization.
 
 ## Cybersecurity
 
